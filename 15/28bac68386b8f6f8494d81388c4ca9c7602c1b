@@ -1,0 +1,23 @@
+packages/cyber-asana/bin/cyber-asana
+  s_e6476ceb12a440::t_1a554ca6a4bae7 1-4
+.changeset/plugin-bin-shim.md
+  s_e6476ceb12a440::t_1e753a87e9723e 1-5
+packages/cyber-asana/src/plugin-bin.test.ts
+  s_e6476ceb12a440::t_ebd9f306f17c1f 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "1528bac68386b8f6f8494d81388c4ca9c7602c1b",
+  "prompts": {},
+  "sessions": {
+    "s_e6476ceb12a440": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "19768221-27db-46c8-b400-13634ea9c41b",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Homa Wong <hwong@paloaltonetworks.com>"
+    }
+  }
+}
