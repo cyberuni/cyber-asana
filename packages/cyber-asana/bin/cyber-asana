@@ -1,0 +1,4 @@
+#!/usr/bin/env node
+// Claude Code puts a plugin's bin/ on PATH. An npm-sourced plugin is unpacked without npm's
+// install, so the package.json "bin" link is never made; this shim stands in for it.
+import('../dist/cli.js')
