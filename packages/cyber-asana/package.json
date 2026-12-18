@@ -9,6 +9,7 @@
 	"author": "unional <homawong@gmail.com>",
 	"license": "MIT",
 	"files": [
+		"bin",
 		"dist",
 		"!dist/**/*.test.*",
 		"!dist/**/*.system.*",
