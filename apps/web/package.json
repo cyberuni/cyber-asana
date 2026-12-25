@@ -10,7 +10,7 @@
 	},
 	"dependencies": {
 		"@astrojs/starlight": "0.43.4",
-		"astro": "7.5.2"
+		"astro": "7.5.3"
 	},
 	"devDependencies": {
 		"typescript": "^7.0.2"
