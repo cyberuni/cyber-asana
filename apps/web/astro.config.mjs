@@ -3,7 +3,8 @@ import { defineConfig } from 'astro/config'
 
 export default defineConfig({
 	site: 'https://cyberuni.github.io',
-	base: '/cyber-asana',
+	// A PR preview builds under its own base, passed in SITE_BASE. The workflow moves hard-coded links there.
+	base: process.env.SITE_BASE ?? '/cyber-asana',
 	integrations: [
 		starlight({
 			title: 'cyber-asana',
