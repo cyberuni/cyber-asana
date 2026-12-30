@@ -50,6 +50,8 @@ describe('the skill forwarders', () => {
 			}
 			const run = spawnSync(process.execPath, [path.join(skillsDir, 'asana/scripts/cyber-asana.mjs'), '--version'], {
 				encoding: 'utf8',
+				// No npx to fall back to: the published package would answer with the same version.
+				env: { ...process.env, PATH: '' },
 			})
 			expect(run.status).toBe(0)
 			expect(run.stdout.trim()).toBe(version)
