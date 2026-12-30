@@ -29,8 +29,9 @@ export default defineConfig([
 		// plugin is actually in, since the plugin directory is a copy of the source
 		// checkout rather than an npm install.
 		//
-		// `bin` points straight at this file, so the `#!/usr/bin/env node` shebang in
-		// `src/cli.ts` has to survive; tsdown preserves it and sets the execute bit.
+		// `bin` points at the `bin/cyber-asana` shim, which imports this file, not at this file
+		// itself: the skill forwarders scan the `bin` file for imports to tell a runnable checkout,
+		// and text inside the bundled dependencies reads as ones that cannot resolve.
 		//
 		// Regexes rather than bare names because these are imported by subpath too
 		// (`@modelcontextprotocol/sdk/server/mcp.js`). Only this package's own
